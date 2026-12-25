@@ -2,7 +2,7 @@
 
 I'm a Software Engineering student at the University of Seville. I mostly build back ends in Java and Python, with Vue on the front. My final degree project is about planning delivery routes with metaheuristics and quantum solvers.
 
-<a href="https://www.linkedin.com/in/pedropayan/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="116"></picture></a>&nbsp;&nbsp;<a href="mailto:pedropayanaguilera@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" alt="pedropayanaguilera@gmail.com" width="260"></picture></a>
+<a href="https://www.linkedin.com/in/pedropayan/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linkedin/linkedin-original.svg" alt="" width="40" height="40"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="89"></picture></a>&nbsp;&nbsp;<a href="mailto:pedropayanaguilera@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" alt="pedropayanaguilera@gmail.com" width="280"></picture></a>
 
 ## Projects
 
