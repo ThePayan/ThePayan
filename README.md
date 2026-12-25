@@ -1,49 +1,55 @@
-<img src="assets/routes.svg" alt="Map of delivery routes leaving from four depots" width="100%">
-
-# Pedro José Payán Aguilera
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Pedro José Payán Aguilera" width="100%"></picture>
 
 I'm a Software Engineering student at the University of Seville. I mostly build back ends in Java and Python, with Vue on the front. My final degree project is about planning delivery routes with metaheuristics and quantum solvers.
 
-[LinkedIn](https://www.linkedin.com/in/pedropayan/) · [pedropayanaguilera@gmail.com](mailto:pedropayanaguilera@gmail.com)
+<a href="https://www.linkedin.com/in/pedropayan/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="116"></picture></a>&nbsp;&nbsp;<a href="mailto:pedropayanaguilera@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" alt="pedropayanaguilera@gmail.com" width="260"></picture></a>
 
 ## Projects
+
+<a href="https://github.com/isa-group/Delivera"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/delivera-dark.svg"><img src="assets/delivera-light.svg" alt="Delivery route drawn on a street map" width="300" align="right"></picture></a>
 
 ### [Delivera](https://github.com/isa-group/Delivera)
 
 Logistics platform developed as a team in the ISA Group organization. I contribute to its route planning service.
 
-`Java` `Spring Boot` `Python` `Vue 3` `Docker`
+<sub>Java, Spring Boot, Python, Vue 3, Docker</sub>
+
+<br clear="both">
+
+<a href="https://github.com/EGC-Esports/uvlhub-egc-proyecto"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/uvlhub-dark.svg"><img src="assets/uvlhub-light.svg" alt="Knockout bracket with the winning path marked" width="300" align="right"></picture></a>
 
 ### [UVLHub Esports](https://github.com/EGC-Esports/uvlhub-egc-proyecto)
 
 Team project that extends [UVLHub](https://www.uvlhub.io), an open science dataset repository, with esports datasets. I worked on two-factor login, dataset versioning with DOIs, synchronization with Zenodo and the download cart.
 
-`Python` `Flask` `MariaDB` `pytest` `Selenium`
+<sub>Python, Flask, MariaDB, pytest, Selenium</sub>
+
+<br clear="both">
+
+<a href="https://github.com/ThePayan/Zephyr-DiscBot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zephyr-dark.svg"><img src="assets/zephyr-light.svg" alt="Two voice waveforms, a question and its answer" width="300" align="right"></picture></a>
 
 ### [Zephyr](https://github.com/ThePayan/Zephyr-DiscBot)
 
 Discord bot that talks in voice channels. It transcribes what people say, answers out loud with an AI model and can interpret between two languages. It also plays music and runs a virtual economy.
 
-`JavaScript` `Node.js` `discord.js` `OpenAI API`
+<sub>JavaScript, Node.js, discord.js, OpenAI API</sub>
+
+<br clear="both">
+
+<a href="https://github.com/ThePayan/relational-machine-learning"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network-dark.svg"><img src="assets/network-light.svg" alt="Follower network where larger nodes have a higher PageRank" width="300" align="right"></picture></a>
 
 ### [Relational machine learning](https://github.com/ThePayan/relational-machine-learning)
 
 Team project that predicts which Twitch users are affiliates. It compares Naive Bayes, decision trees, KNN and neural networks, with and without measures taken from the follower network such as PageRank.
 
-`Python` `scikit-learn` `Keras` `NetworkX`
+<sub>Python, scikit-learn, Keras, NetworkX</sub>
+
+<br clear="both">
 
 ## Tech stack
 
-| Area | Tools |
-| --- | --- |
-| Languages | Java, Python, TypeScript, JavaScript, C#, SQL |
-| Back end | Spring Boot, Flask, FastAPI, Django, Express, Fastify |
-| Front end | Vue 3, Vite |
-| Databases | PostgreSQL, MariaDB, MongoDB, SQLite |
-| Optimization and ML | jMetal, Qiskit, scikit-learn, Keras |
-| Testing | JUnit, pytest, Vitest, Playwright, Selenium |
-| Infrastructure | Docker, GitHub Actions, Prometheus, Grafana |
-| Games | Godot |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-1-dark.svg"><img src="assets/stack-1-light.svg" alt="Languages: Java, Python, TypeScript, JavaScript, C#, SQL. Games: Godot. Back end: Spring Boot, Flask, FastAPI, Django, Express, Fastify. Front end: Vue 3, Vite." width="336"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-2-dark.svg"><img src="assets/stack-2-light.svg" alt="Testing: JUnit, pytest, Vitest, Playwright, Selenium. Infrastructure: Docker, GitHub Actions, Prometheus, Grafana. Databases: PostgreSQL, MariaDB, MongoDB, SQLite. Optimization: jMetal, Qiskit. Machine learning: scikit-learn, Keras." width="336"></picture>
 
 <details>
 <summary><b>Leer en español</b></summary>
