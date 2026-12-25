@@ -48,8 +48,8 @@ Team project that predicts which Twitch users are affiliates. It compares Naive 
 
 ## Tech stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-1-dark.svg"><img src="assets/stack-1-light.svg" alt="Languages: Java, Python, TypeScript, JavaScript, C#, SQL. Games: Godot. Back end: Spring Boot, Flask, FastAPI, Django, Express, Fastify. Front end: Vue 3, Vite." width="336"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-2-dark.svg"><img src="assets/stack-2-light.svg" alt="Testing: JUnit, pytest, Vitest, Playwright, Selenium. Infrastructure: Docker, GitHub Actions, Prometheus, Grafana. Databases: PostgreSQL, MariaDB, MongoDB, SQLite. Optimization: jMetal, Qiskit. Machine learning: scikit-learn, Keras." width="336"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-1-dark.svg"><img src="assets/stack-1-light.svg" alt="Languages: Java, Python, TypeScript, JavaScript, C#, SQL. Games: Godot. Back end: Spring Boot, Flask, FastAPI, Django, Express, Fastify. Front end: Vue 3, Vite." width="284" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-2-dark.svg"><img src="assets/stack-2-light.svg" alt="Testing: JUnit, pytest, Vitest, Playwright, Selenium. Infrastructure: Docker, GitHub Actions, Prometheus, Grafana. Databases: PostgreSQL, MariaDB, MongoDB, SQLite. Optimization: jMetal, Qiskit. ML: scikit-learn, Keras." width="284" align="top"></picture>
 
 <details>
 <summary><b>Leer en español</b></summary>
